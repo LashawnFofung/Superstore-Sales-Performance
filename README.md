@@ -1,7 +1,6 @@
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/readme-header-dark.svg"><img src="assets/readme/readme-header-light.svg" width="880" alt="Superstore Sales Performance: $2.3M in sales, a 12.47% profit ratio."></picture></p>
 
-# 🛒 Superstore Sales Performance
-### Why $2.3M in sales produced only a 12.47% profit ratio, and how to fix it
+<div align="center">
 
 **Data Analysis · Tableau · SQL · Project Management** · Orders Jan 2018 – Dec 2021 · Completed July 2025
 
@@ -13,6 +12,25 @@
 [![Superstore Sales Performance Dashboard](Images/Superstore%20Sales%20Performance%20Dashboard.png)](https://public.tableau.com/shared/MP44DZ8ZT?%3Adisplay_count=n&%3Aorigin=viz_share_link)
 
 </div>
+
+## Quick Tour
+
+Dark blue cards are the biggest leak and the fix.
+
+<table>
+<tr>
+<td><a href="#-profitability-sales-dont-equal-profit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-01-profitability-dark.svg"><img src="assets/readme/card-01-profitability-light.svg" width="420" alt="Profitability: Sales don’t equal profit. Finding."></picture></a></td>
+<td><a href="#-regions-two-engines-one-problem-area"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-02-regions-dark.svg"><img src="assets/readme/card-02-regions-light.svg" width="420" alt="Regions: Central underperforms. Finding."></picture></a></td>
+</tr>
+<tr>
+<td><a href="#-products-where-the-margin-is"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-03-products-dark.svg"><img src="assets/readme/card-03-products-light.svg" width="420" alt="Products: Furniture margin is 3.5%. Finding."></picture></a></td>
+<td><a href="#-customers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-04-customers-dark.svg"><img src="assets/readme/card-04-customers-light.svg" width="420" alt="Customers: Who drives the margin. Finding."></picture></a></td>
+</tr>
+<tr>
+<td><a href="#recommendations"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-05-recommendations-dark.svg"><img src="assets/readme/card-05-recommendations-light.svg" width="420" alt="Recommendations: Profitability-first strategy. Decision."></picture></a></td>
+<td><a href="#project-management"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-06-project-management-dark.svg"><img src="assets/readme/card-06-project-management-light.svg" width="420" alt="Project Management: Full plan with a WBS. Plan."></picture></a></td>
+</tr>
+</table>
 
 ---
 
@@ -161,3 +179,7 @@ I ran this as a real project, not just an analysis, acting as project manager, b
 **Lashawn Fofung** · Technical Product Manager · [LinkedIn](https://www.linkedin.com/in/lashawnfofung/) · [Data Portfolio](https://github.com/LashawnFofung/Data-Analysis-Portfolio) · [All Projects](https://github.com/LashawnFofung/LashawnFofung-Portfolio)
 
 </div>
+
+---
+
+<p align="center"><sub>Built by Lashawn Fofung · LF™ · Learn. Apply. Grow. Repeat.</sub></p>
